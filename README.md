@@ -43,13 +43,13 @@ A modern and responsive personal portfolio website showcasing my projects, skill
 
 ## 🌐 Live Demo
 
-https://your-vercel-link.vercel.app
+https://rahulparihar-ai.vercel.app/
 
 ---
 
 ## 📸 Preview
 
-(Add portfolio screenshot here)
+![Portfolio Preview](assets/preview/preview.png)
 
 ---
 
